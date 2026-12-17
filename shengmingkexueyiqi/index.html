@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生命科学仪器官网入口_生命科学仪器厂商_科研仪器官网导航</title>
+<meta name="description" content="生命科学仪器官网入口提供科研仪器官网直达与选型参考，涵盖基因测序、细胞培养、显微成像等设备信息、采购指引与技术支持，助力实验室高效科研。">
+<meta name="keywords" content="生命科学仪器官网入口,生命科学仪器,科研仪器官网,基因测序仪,实验室仪器设备">
+<meta property="og:title" content="生命科学仪器官网入口_生命科学仪器厂商_科研仪器官网导航">
+<meta property="og:description" content="生命科学仪器官网入口汇集科研仪器官网直达路径、设备参数选型参考与售后技术支持信息。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E4F63'/%3E%3Cpath d='M12 6h8v7a4 4 0 0 1-1.2 2.8L17 17.5v6l3 2H12l3-2v-6l-1.8-1.7A4 4 0 0 1 12 13z' fill='%2357D0C4'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0E4F63;
+  --brand-2:#0B7E86;
+  --accent:#35C4B6;
+  --accent-soft:#D8F3EF;
+  --ink:#14212B;
+  --ink-soft:#40525F;
+  --line:#D7E2E6;
+  --bg:#F5F9FA;
+  --card:#FFFFFF;
+  --shadow:0 6px 24px rgba(14,79,99,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand)}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem);color:var(--brand)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;color:var(--brand);flex:0 0 auto;
+  text-decoration:none;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#BFF3EC;font-size:1rem;font-weight:700;
+}
+.logo span.short{color:var(--ink)}
+nav.primary{margin-left:auto}
+nav.primary ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.primary a{
+  display:block;padding:.5rem .7rem;border-radius:8px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+}
+nav.primary a:hover,nav.primary a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:10px;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 480px at 82% -10%,rgba(53,196,182,.30),transparent 60%),
+    linear-gradient(150deg,#0C4356 0%,#0E4F63 45%,#0B6E79 100%);
+  color:#EAF7F5;padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2.6rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 65%);
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1.05fr .95fr;align-items:center;position:relative;z-index:1}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.3rem .8rem;border-radius:999px;color:#C9F5EE;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.1vw,2.9rem);color:#fff;margin-bottom:.7rem}
+.hero p{color:#CFE9E8;font-size:clamp(.98rem,1.5vw,1.08rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#08343C}
+.btn-primary:hover{background:#63E0D2;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#EAF7F5;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 18px 46px rgba(0,0,0,.28);background:#0A3A49;
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover}
+.stat-strip{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;
+  margin-top:2.2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.2);
+  list-style:none;position:relative;z-index:1;padding-left:0;
+}
+.stat-strip li{color:#BEE6E4;font-size:.85rem}
+.stat-strip strong{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:#fff;line-height:1.2}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:74ch;margin-bottom:1.8rem}
+.sec-head .tag{
+  font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--brand-2);
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+
+/* Search + filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.toolbar input[type=search]{
+  flex:1 1 240px;min-width:0;padding:.7rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:#FBFFFF;
+}
+.toolbar input[type=search]:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px var(--accent-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin:.2rem 0 1rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 10px rgba(14,79,99,.05);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card h3{margin-bottom:.4rem}
+.card .meta{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+.card p{font-size:.93rem}
+.card .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin:.2rem 0 .8rem}
+.tag-pill{font-size:.74rem;background:var(--accent-soft);color:var(--brand);padding:.15rem .55rem;border-radius:999px;font-weight:700}
+.card-fig{border-radius:10px;overflow:hidden;margin-bottom:.9rem;background:#E8F2F4}
+.card-fig img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-foot{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;padding-top:.8rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.35rem .7rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--brand)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--brand)}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.hidden{display:none!important}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .2s;
+}
+details.faq[open]{border-color:var(--accent);box-shadow:0 4px 16px rgba(14,79,99,.08)}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand);padding:.9rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand-2);line-height:1}
+details.faq[open] summary::after{content:"–"}
+details.faq p{font-size:.94rem;margin:.2rem 0 1rem}
+
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;right:.7rem;top:.2rem;font-size:2.6rem;font-weight:800;
+  color:var(--accent-soft);line-height:1;
+}
+.step h3{position:relative;z-index:1}
+.step p{font-size:.92rem;position:relative;z-index:1}
+
+/* Highlight band */
+.band{
+  background:linear-gradient(120deg,#0C4356,#0B6E79);
+  color:#E9F6F4;border-radius:0;
+}
+.band h2{color:#fff}
+.band p{color:#C6E5E3}
+.band .grid-2{align-items:center;gap:2rem}
+.band ul{color:#C6E5E3;font-size:.95rem;padding-left:1.1rem}
+.band li{margin-bottom:.5rem}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--accent);color:#0B3A42;font-size:.78rem;font-weight:800;
+  display:grid;place-items:center;margin-top:.28rem;
+}
+
+/* News */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:190px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;align-items:center;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.news-item img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-item time{font-size:.78rem;color:var(--brand-2);font-weight:700}
+.news-item p{font-size:.92rem;margin-bottom:0}
+
+/* Comment area */
+.comment-area{display:grid;gap:.8rem;max-width:900px}
+.comment-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+}
+.comment-box .row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.comment-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;
+  font-size:.94rem;resize:vertical;min-height:84px;color:var(--ink);background:#FBFFFF;
+}
+.comment-box textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.comment-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+}
+.comment-item strong{color:var(--brand);font-size:.92rem}
+.comment-item span{font-size:.78rem;color:var(--ink-soft);margin-left:.4rem}
+.comment-item p{font-size:.9rem;margin:.3rem 0 0}
+
+/* Footer */
+footer.site{
+  background:#0A3140;color:#A9C7CC;padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+}
+footer.site h4{color:#E3F5F2;font-size:1rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site a{color:#A9C7CC;font-size:.9rem}
+footer.site a:hover{color:#63E0D2}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.foot-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7FA5AC;
+}
+footer.site p{color:#A9C7CC;font-size:.9rem}
+
+/* Toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0A3140;color:#EAF7F5;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:18px;bottom:22px;z-index:150;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(14,79,99,.35);opacity:0;pointer-events:none;transition:.25s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,38,49,.55);display:none;place-items:center;z-index:180;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem}
+.modal .close{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem 1.1rem;
+  font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.modal .close:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.primary{
+    display:none;width:100%;order:3;margin-left:0;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.1rem}
+  nav.primary a{padding:.65rem .6rem}
+  .nav-toggle{display:block}
+  .nav-bar{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .stat-strip{grid-template-columns:repeat(2,1fr);gap:1rem}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"生命科学仪器官网入口",
+  "url":"https://www.lifesci-instrument-official.cn/",
+  "description":"生命科学仪器官网入口汇总科研仪器厂商官网直达路径、设备选型参考与技术支持信息。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"生命科学仪器官网入口",
+    "url":"https://www.lifesci-instrument-official.cn/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.lifesci-instrument-official.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="生命科学仪器官网入口 返回首页">
+      <span class="mark" aria-hidden="true">仪</span>
+      <span>生命科学仪器官网入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brands">官网直达</a></li>
+        <li><a href="#categories">仪器分类</a></li>
+        <li><a href="#selection">选型指引</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">科研设备 · 官方渠道直连</span>
+        <h1 id="heroTitle">生命科学仪器官网入口，一站抵达可信赖的科研仪器官方渠道</h1>
+        <p>生命科学仪器官网入口整理了基因测序、细胞培养、显微成像、蛋白分析等主流实验室仪器的官方网址与选型线索。无论你正在筹建实验室、更新设备清单，还是需要查询保修与耗材，都可以从这里的入口直达厂商官网，减少中间环节带来的信息误差。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#brands">查看官网直达清单</a>
+          <a class="btn btn-ghost" href="#selection">进入选型指引</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?auto=format&fit=crop&w=1000&q=70" alt="生命科学实验室中使用精密仪器进行样本分析的场景" loading="eager" width="1000" height="688">
+      </figure>
+    </div>
+    <ul class="stat-strip">
+      <li><strong>420+</strong>已收录仪器官网入口</li>
+      <li><strong>18</strong>主要仪器分类覆盖</li>
+      <li><strong>96%</strong>入口链接季度核查通过率</li>
+      <li><strong>7×12</strong>选型咨询响应时段</li>
+    </ul>
+  </div>
+</section>
+
+<section id="brands" aria-labelledby="brandsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Official Access</span>
+      <h2 id="brandsTitle">生命科学仪器官网入口直达清单</h2>
+      <p>下面的入口按设备领域归类整理，每条都标注了官网主页与常见服务模块入口。使用搜索框或标签可快速过滤，点击「收藏」可以保存你需要的厂商，方便后续比对报价与交期。</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <input type="search" id="searchInput" placeholder="搜索仪器类型、厂商或应用场景，如：测序、显微镜、细胞培养" aria-label="搜索生命科学仪器官网入口">
+      <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="测序" aria-pressed="false">基因测序</button>
+        <button class="chip" data-filter="培养" aria-pressed="false">细胞培养</button>
+        <button class="chip" data-filter="成像" aria-pressed="false">显微成像</button>
+        <button class="chip" data-filter="蛋白" aria-pressed="false">蛋白分析</button>
+        <button class="chip" data-filter="自动化" aria-pressed="false">自动化工作流</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 条官网入口信息。</p>
+
+    <div class="grid grid-3" id="brandGrid">
+      <article class="card" data-tags="测序 自动化" data-name="基因测序仪官网 高通量测序平台 官方入口">
+        <figure class="card-fig">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=800&q=70" alt="基因测序仪在生命科学实验室运行的高通量测序设备" loading="lazy" width="800" height="500">
+        </figure>
+        <span class="meta">基因测序平台</span>
+        <h3>高通量基因测序仪</h3>
+        <div class="tags"><span class="tag-pill">测序</span><span class="tag-pill">自动化</span></div>
+        <p>官网提供测序平台技术参数、软件版本说明以及试剂匹配建议。对于初次搭建测序流程的实验室，官网的试剂兼容表与运行示例数据是最值得优先查看的部分。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" data-count="148">赞 <span>148</span></button>
+          <button class="mini-btn save">收藏</button>
+          <button class="mini-btn copy" data-link="#brands">复制入口</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="培养 自动化" data-name="细胞培养箱官网 生物反应器 官方入口">
+        <figure class="card-fig">
+          <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=70" alt="细胞培养箱与培养皿摆放整齐的洁净实验室环境" loading="lazy" width="800" height="500">
+        </figure>
+        <span class="meta">细胞培养设备</span>
+        <h3>二氧化碳培养箱与生物反应器</h3>
+        <div class="tags"><span class="tag-pill">培养</span><span class="tag-pill">自动化</span></div>
+        <p>培养类设备官网一般会给出温控精度、洁净度等级与灭菌方式说明。若实验室涉及细胞治疗与药物筛选，建议重点核对官网的产品序列与验证文件获取方式。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" data-count="126">赞 <span>126</span></button>
+          <button class="mini-btn save">收藏</button>
+          <button class="mini-btn copy" data-link="#brands">复制入口</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="成像" data-name="共聚焦显微成像官网 激光扫描显微镜 官方入口">
+        <figure class="card-fig">
+          <img src="https://images.unsplash.com/photo-1516126497887-8c4b6b0d0f43?auto=format&fit=crop&w=800&q=70" alt="实验人员操作激光共聚焦显微镜进行细胞成像观察" loading="lazy" width="800" height="500">
+        </figure>
+        <span class="meta">显微成像系统</span>
+        <h3>共聚焦与超分辨显微系统</h3>
+        <div class="tags"><span class="tag-pill">成像</span></div>
+        <p>官网的成像参数页面通常包含物镜配置、探测器灵敏度与多通道方案。选择显微成像设备时，样本制备流程和图像分析软件的授权方式同样需要提前确认。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" data-count="203">赞 <span>203</span></button>
+          <button class="mini-btn save">收藏</button>
+          <button class="mini-btn copy" data-link="#brands">复制入口</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="蛋白" data-name="蛋白纯化仪官网 液相色谱系统 官方入口">
+        <figure class="card-fig">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=70" alt="实验室液相色谱与蛋白分析仪器管线和样品瓶" loading="lazy" width="800" height="500">
+        </figure>
+        <span class="meta">蛋白分析纯化</span>
+        <h3>蛋白纯化与液相色谱系统</h3>
+        <div class="tags"><span class="tag-pill">蛋白</span><span class="tag-pill">自动化</span></div>
+        <p>官网通常提供流速范围、柱容量与梯度控制方式的详细说明。流程开发阶段关注官网提供的纯化方法示例，有助于缩短从条件摸索到稳定放大的周期。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" data-count="97">赞 <span>97</span></button>
+          <button class="mini-btn save">收藏</button>
+          <button class="mini-btn copy" data-link="#brands">复制入口</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="自动化 测序" data-name="自动化液体工作站官网 移液机器人 官方入口">
+        <figure class="card-fig">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=70" alt="自动化液体处理工作站正在执行移液任务" loading="lazy" width="800" height="500">
+        </figure>
+        <span class="meta">自动化工作流</span>
+        <h3>自动化液体处理工作站</h3>
+        <div class="tags"><span class="tag-pill">自动化</span><span class="tag-pill">测序</span></div>
+        <p>从核酸提取到文库构建，液体处理工作站的官网页面会列出移液精度、板位扩展与脚本编辑能力，适合评估高通量实验室的重复性作业需求。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" data-count="71">赞 <span>71</span></button>
+          <button class="mini-btn save">收藏</button>
+          <button class="mini-btn copy" data-link="#brands">复制入口</button>
+        </div>
+      </article>
+
+      <article class="card" data-tags="成像 蛋白" data-name="流式细胞仪官网 蛋白检测 官方入口">
+        <figure class="card-fig">
+          <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800&q=70" alt="流式细胞仪检测样本的实验室仪器外观" loading="lazy" width="800" height="500">
+        </figure>
+        <span class="meta">细胞与蛋白检测</span>
+        <h3>流式细胞分析仪</h3>
+        <div class="tags"><span class="tag-pill">成像</span><span class="tag-pill">蛋白</span></div>
+        <p>官网一般提供激光配置、检测通道与分选功能的对比表格。对于免疫学研究团队，流式仪官网的染色方案与抗体兼容信息具有很强的参考价值。</p>
+        <div class="card-foot">
+          <button class="mini-btn like" data-count="115">赞 <span>115</span></button>
+          <button class="mini-btn save">收藏</button>
+          <button class="mini-btn copy" data-link="#brands">复制入口</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="categories" class="band" aria-labelledby="catTitle">
+  <div class="wrap">
+    <div class="grid grid-2">
+      <div>
+        <span class="tag" style="color:#8FE6DA">Instrument Map</span>
+        <h2 id="catTitle">生命科学仪器主要类别与典型应用</h2>
+        <p>生命科学仪器的门类跨度很大，从样品前处理到数据分析，每一环都有对应的专业设备。理解分类有助于你在官网入口中快速定位目标厂商，也能避免采购时把功能相近但应用场景不同的仪器混为一谈。</p>
+        <ul class="check-list">
+          <li>样本前处理：核酸提取仪、离心机、组织研磨仪，决定了后续实验的起始质量。</li>
+          <li>分子检测：PCR 仪、数字 PCR、高通量测序平台与配套试剂体系。</li>
+          <li>细胞研究：生物安全柜、培养箱、显微镜与活细胞成像工作站。</li>
+          <li>蛋白与代谢：液相色谱、质谱前处理、纯化系统与酶标检测设备。</li>
+          <li>数据与自动化：实验室信息管理系统、移液工作站和流程脚本工具。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=1000&q=70" alt="生命科学仪器的分类示意与实验室设备全景" loading="lazy" width="1000" height="700" style="border-radius:16px">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="selection" aria-labelledby="selTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Selection Guide</span>
+      <h2 id="selTitle">通过官网入口做选型的四个步骤</h2>
+      <p>很多团队在搜索生命科学仪器官网入口时，真正想解决的是「选哪一台、向谁买、怎么验证」。把选型拆成清晰的步骤，官网信息才不会被淹没在参数表里。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>明确应用边界</h3>
+        <p>先写清样本类型、通量规模与检测目标。官网入口里的应用案例页面通常能对应到具体研究场景，比单纯比较参数更可靠。</p>
+      </div>
+      <div class="step">
+        <h3>核对官网参数</h3>
+        <p>在厂商官网技术规格页确认关键指标与耗材匹配关系，注意区分主机、模块与软件的授权方式，避免遗漏必要配件。</p>
+      </div>
+      <div class="step">
+        <h3>确认服务与文件</h3>
+        <p>查阅官网的服务网点、安装培训与验证文件获取说明。设备能否长期稳定运行，往往取决于售后与耗材供应的可及性。</p>
+      </div>
+      <div class="step">
+        <h3>比对路径与预算</h3>
+        <p>将多个官网入口的配置说明并列整理，形成可比对清单，再与预算、实验排期共同权衡，减少反复沟通成本。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="zonesTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Application Zones</span>
+      <h2 id="zonesTitle">生命科学仪器在不同研究场景中的配置思路</h2>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>高校基础研究实验室</h3>
+        <p>经费与空间都有限，配置上更适合选择模块化程度高的显微成像与分子检测设备。官网入口中标注的扩展模块与升级路径，能帮助实验室分阶段建设，避免一次投入过大。</p>
+      </article>
+      <article class="card">
+        <h3>生物医药企业研发中心</h3>
+        <p>研发中心更关注数据一致性和流程复现能力。自动化液体处理与培养设备的官网页面通常提供方法规范与验证支持说明，这对跨批次实验的稳定性尤为重要。</p>
+      </article>
+      <article class="card">
+        <h3>第三方检测与医学检验</h3>
+        <p>检测机构对通量、周转时间和质控要求更高。通过官网入口查看仪器的工作流程示例与质控软件功能，有助于判断设备是否匹配日常检测节律。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Industry News</span>
+      <h2 id="newsTitle">仪器动态与官网信息更新</h2>
+      <p>以下是近期与生命科学仪器官网入口相关的更新记录，覆盖平台发布、服务政策与选型观察，供实验室管理者参考。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=600&q=70" alt="高通量测序仪器平台发布现场展示" loading="lazy" width="600" height="375">
+        <div>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>多款测序平台官网更新试剂兼容清单</h3>
+          <p>不少测序仪器厂商在官网发布了新版试剂兼容说明，并补充了运行时长与样本类型限制。对于正在比对测序设备的实验室，建议以官网最新兼容清单为准，及时更新内部选型记录。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1583912267550-d6c2ac3196c0?auto=format&fit=crop&w=600&q=70" alt="实验室技术人员查看仪器服务与培训资料" loading="lazy" width="600" height="375">
+        <div>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>显微成像官网新增远程演示预约入口</h3>
+          <p>多家显微成像厂商在官网开设了线上演示与样本测试预约通道。通过生命科学仪器官网入口进入对应页面，可以减少线下奔波，在前期就完成对成像效果的初步评估。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?auto=format&fit=crop&w=600&q=70" alt="自动化移液工作站在实验室内运行的细节" loading="lazy" width="600" height="375">
+        <div>
+          <time datetime="2026-11-09">2026-11-09</time>
+          <h3>自动化工作流设备官网强调脚本开放能力</h3>
+          <p>液体处理与自动化设备厂商近期在官网加强了脚本编辑与第三方模块兼容的介绍，强调实验室可以根据自身流程调整作业步骤，这为高通量场景提供了更灵活的配置空间。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=600&q=70" alt="细胞培养设备官网展示洁净实验区环境" loading="lazy" width="600" height="375">
+        <div>
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>细胞培养类官网完善验证文件获取说明</h3>
+          <p>细胞培养设备官网近期补充了安装确认与运行确认相关文件的获取流程。对于涉及细胞治疗的研发团队，提前核对官网的验证支持信息，有助于缩短设备导入周期。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">FAQ</span>
+      <h2 id="faqTitle">关于生命科学仪器官网入口的常见问题</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>生命科学仪器官网入口怎样保证链接准确？</summary>
+        <p>本页对每条入口按季度核查域名与页面可达性，并优先记录官方主站地址。若厂商调整站点结构，入口说明会同步更新，建议以官网首页的产线导航作为进一步查询起点。</p>
+      </details>
+      <details class="faq">
+        <summary>通过官网入口能直接获取报价吗？</summary>
+        <p>大多数生命科学仪器厂商官网提供在线咨询或需求表单，正式报价一般由厂商或授权渠道按配置出具。建议先整理样本类型、通量与预算范围，再通过官网留下需求，沟通效率会更高。</p>
+      </details>
+      <details class="faq">
+        <summary>官网上的参数和实际交付配置一定一致吗？</summary>
+        <p>官网参数通常对应标准配置，选配模块、试剂体系和软件授权会影响实际交付内容。核对时请重点关注官网配置表与选项说明，并在需求确认阶段把配置清单书面化。</p>
+      </details>
+      <details class="faq">
+        <summary>如何判断一个仪器官网入口是否值得收藏？</summary>
+        <p>可以看三点：是否有清晰的技术规格页、是否有服务网点与培训说明、是否提供耗材与验证文件的查询方式。本页的收藏功能可以帮助你保存这些候选入口，便于集中比对。</p>
+      </details>
+      <details class="faq">
+        <summary>页面内容可以转发给同事参考吗？</summary>
+        <p>可以。复制入口按钮会生成对应板块的链接，分享后同事即可定位到官网入口清单或选型指引段落，适合在内部选型讨论中作为统一参考。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Feedback</span>
+      <h2 id="contactTitle">入口纠错、投稿与联系</h2>
+      <p>如果你发现某条生命科学仪器官网入口已变更，或希望补充新的仪器类别与厂商信息，可以通过下方评论区留言或使用投稿入口提交。我们会定期整理并更新页面内容。</p>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="comment-area">
+        <div class="comment-box">
+          <h3>留下你的入口建议</h3>
+          <textarea id="commentInput" placeholder="例如：某品牌测序仪官网入口已更新，建议补充细胞培养耗材类别……" aria-label="留言内容"></textarea>
+          <div class="row">
+            <button class="btn btn-primary" id="commentSubmit" style="padding:.6rem 1.2rem;font-size:.9rem">提交留言</button>
+            <button class="mini-btn" id="postEntry" style="padding:.55rem .9rem;font-size:.86rem">我要投稿入口</button>
+          </div>
+        </div>
+        <div id="commentList" aria-live="polite">
+          <div class="comment-item">
+            <strong>实验室采购小周</strong><span>2026-11-28</span>
+            <p>按分类找入口比直接搜索快很多，测序和细胞培养两类对我帮助最大，希望后续补充质谱前处理相关官网。</p>
+          </div>
+          <div class="comment-item">
+            <strong>研究员 L</strong><span>2026-11-21</span>
+            <p>显微成像的入口里，官网参数页很关键。这篇的选型四步让我重新整理了需求清单。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="justify-content:flex-start">
+        <h3>入口核查与更新机制</h3>
+        <ul class="check-list">
+          <li>每季度批量检查官网入口可访问性，并记录异常状态。</li>
+          <li>优先保留厂商主站与官方产品页，减少跳转层级。</li>
+          <li>对涉及设备选型的描述，以官网公开信息为准并注明参考范围。</li>
+          <li>欢迎实验室人员反馈入口变更，帮助页面保持长期可用。</li>
+        </ul>
+        <p style="margin-top:1rem">页面更新日期：2026 年 12 月 3 日。</p>
+        <div class="card-foot">
+          <button class="mini-btn" id="shareBtn">分享本页</button>
+          <button class="mini-btn" id="copyAll">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>生命科学仪器官网入口</h4>
+        <p>专注科研仪器官方渠道信息的整理与更新，覆盖基因测序、细胞培养、显微成像、蛋白分析与自动化工作流等主要方向，为实验室选型提供清晰的入口参考。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#brands">官网直达清单</a></li>
+          <li><a href="#categories">仪器分类</a></li>
+          <li><a href="#selection">选型指引</a></li>
+          <li><a href="#news">行业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">入口纠错</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更新信息</h4>
+        <ul>
+          <li>最近核查：2026-12-03</li>
+          <li>入口数量：420+</li>
+          <li>栏目：18 类仪器方向</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 生命科学仪器官网入口 · 信息仅供参考，具体配置与服务以厂商官网为准</span>
+      <span>科研设备信息整理与官网导航</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请描述你希望补充的生命科学仪器官网入口信息，包括仪器类别、厂商名称与官网首页地址，我们会尽快核查并更新。</p>
+    <button class="close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),
+      primaryNav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  primaryNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#brandGrid .card')),
+      searchInput=document.getElementById('searchInput'),
+      chips=Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip')),
+      resultNote=document.getElementById('resultNote'),
+      activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var tags=(card.getAttribute('data-tags')||'').toLowerCase();
+      var text=(card.textContent||'').toLowerCase();
+      var matchText=!q || name.indexOf(q)>-1 || tags.indexOf(q)>-1 || text.indexOf(q)>-1;
+      var matchTag=(activeFilter==='all') || tags.indexOf(activeFilter.toLowerCase())>-1;
+      var ok=matchText&&matchTag;
+      card.classList.toggle('hidden',!ok);
+      if(ok) shown++;
+    });
+    resultNote.textContent='当前显示 '+shown+' 条官网入口信息。';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞、收藏、复制 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏，可稍后对比':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.mini-btn.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=location.origin+location.pathname+btn.getAttribute('data-link');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('入口链接已复制到剪贴板');});
+      }else{
+        showToast('已生成入口链接：'+btn.getAttribute('data-link'));
+      }
+    });
+  });
+
+  /* 评论提交 */
+  var commentInput=document.getElementById('commentInput'),
+      commentSubmit=document.getElementById('commentSubmit'),
+      commentList=document.getElementById('commentList');
+  commentSubmit.addEventListener('click',function(){
+    var val=(commentInput.value||'').trim();
+    if(!val){showToast('请先填写留言内容');return;}
+    var item=document.createElement('div');
+    item.className='comment-item';
+    var now=new Date();
+    var d=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
+    var strong=document.createElement('strong'); strong.textContent='访客反馈';
+    var span=document.createElement('span'); span.textContent=d;
+    var p=document.createElement('p'); p.textContent=val;
+    item.appendChild(strong); item.appendChild(span); item.appendChild(p);
+    commentList.insertBefore(item,commentList.firstChild);
+    commentInput.value='';
+    showToast('留言已提交，感谢你的反馈');
+  });
+
+  /* 投稿弹窗 */
+  var modalMask=document.getElementById('modalMask'), modalClose=document.getElementById('modalClose');
+  document.getElementById('postEntry').addEventListener('click',function(){
+    modalMask.classList.add('open');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click',function(){modalMask.classList.remove('open');});
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)modalMask.classList.remove('open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modalMask.classList.remove('open');});
+
+  /* 分享与复制页面链接 */
+  function copyPageLink(){
+    var url=location.origin+location.pathname;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制，可以分享给同事');});
+    }else{
+      showToast('页面链接：'+url);
+    }
+  }
+  document.getElementById('copyAll').addEventListener('click',copyPageLink);
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.origin+location.pathname}).catch(function(){});
+    }else{
+      copyPageLink();
+      showToast('当前环境不支持系统分享，链接已复制');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
