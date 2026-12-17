@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>经典复古_经典复古家居_中古风生活美学</title>
+<meta name="description" content="经典复古品牌官网，专注中古风家居与经典复古生活美学，提供复古家具、灯具、器物与空间搭配指南，记录有年代感的日常。">
+<meta name="keywords" content="经典复古,经典复古家居,中古风,复古家具,经典复古生活美学">
+<meta name="theme-color" content="#1f3d3a">
+<link rel="canonical" href="https://www.jingdianfugu.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "经典复古",
+  "url": "https://www.jingdianfugu.example/",
+  "description": "经典复古生活美学品牌，专注中古风家居、复古家具与器物选品。",
+  "foundingDate": "2014-05-18",
+  "slogan": "让时间留下好看的痕迹",
+  "logo": "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=200&q=60",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.jingdianfugu.example/weibo",
+    "https://www.jingdianfugu.example/shop"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f3d3a;
+  --brand-2:#2c5a54;
+  --brand-3:#0f2624;
+  --accent:#b0672f;
+  --accent-2:#d9a05b;
+  --paper:#f3f0e8;
+  --card:#fbfaf6;
+  --ink:#22282a;
+  --muted:#5c6563;
+  --line:#dcd7c9;
+  --shadow:0 10px 30px rgba(31,61,58,.12);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC",Georgia,"Songti SC","STSong",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:4px}
+::selection{background:var(--accent-2);color:#fff}
+
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.2rem}
+
+/* 顶栏 */
+.topbar{background:var(--brand-3);color:#cfd9d6;font-size:.82rem;padding:.35rem 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.85}
+
+/* 头部导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(243,240,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{font-size:1.34rem;font-weight:700;letter-spacing:.18em;color:var(--brand);white-space:nowrap}
+.logo em{font-style:normal;color:var(--accent);font-size:.72em;letter-spacing:.05em;margin-left:.3em}
+.menu{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.menu a{display:block;padding:.45rem .7rem;font-size:.94rem;color:var(--ink);border-radius:8px;transition:background .2s,color .2s}
+.menu a:hover,.menu a:focus{background:var(--brand);color:#fff}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:.8rem;z-index:99;background:var(--accent);color:#fff;padding:.5rem .9rem;border-radius:8px;position:fixed}
+
+.toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .85rem;font-size:.95rem;cursor:pointer;font-family:inherit}
+.toggle:hover{background:var(--brand-2)}
+
+/* 首屏 */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--brand-3)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(115deg,rgba(15,38,36,.92) 0%,rgba(31,61,58,.78) 48%,rgba(176,103,47,.55) 100%),url("https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+}
+.hero .wrap{position:relative;padding:5.2rem 1.2rem 4.4rem;display:grid;gap:2.2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.04em}
+.hero h1 span{display:block;font-size:.42em;letter-spacing:.35em;color:var(--accent-2);margin-bottom:.8rem;font-weight:400}
+.hero p{font-size:1.03rem;max-width:34em;color:#e6ecea;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;transition:transform .2s,background .2s,color .2s;border:1px solid transparent}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#8d5020;color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--brand);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:6px solid rgba(255,255,255,.14)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;transition:transform .6s}
+.hero-figure:hover img{transform:scale(1.05)}
+.hero-note{font-size:.82rem;color:#c9d5d2;margin-top:.7rem}
+
+/* 数据条 */
+.stats{background:var(--brand);color:#e8efed;padding:1.6rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats b{display:block;font-size:1.7rem;color:var(--accent-2);letter-spacing:.04em}
+.stats span{font-size:.86rem;color:#c3d1ce}
+
+/* 通用 section */
+section{padding:4rem 0}
+section:nth-of-type(even){background:var(--card)}
+.sec-head{max-width:62ch;margin:0 auto 2.4rem;text-align:center}
+.sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:.3em;color:var(--accent);border:1px solid var(--accent);padding:.15rem .7rem;border-radius:999px;margin-bottom:1rem}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .8rem;color:var(--brand);letter-spacing:.03em}
+h3{font-size:1.16rem;color:var(--brand-2);margin:0 0 .6rem}
+.lead{color:var(--muted);font-size:1rem;margin:0}
+p{margin:0 0 1rem}
+
+/* 品牌介绍 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.about-grid figure:hover img{transform:scale(1.04)}
+.about-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.65rem}
+.about-list li{padding-left:1.6rem;position:relative;color:var(--muted)}
+.about-list li::before{content:"";position:absolute;left:0;top:.68em;width:.62rem;height:.62rem;background:var(--accent);border-radius:2px;transform:rotate(45deg)}
+
+/* 选品网格 & 筛选 */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;justify-content:center;margin-bottom:1.8rem}
+.chip{background:transparent;border:1px solid var(--line);color:var(--muted);padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.6rem;max-width:26rem;margin:0 auto 1.4rem;flex-wrap:wrap}
+.search-row input{flex:1 1 12rem;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;background:#fff;font-family:inherit;font-size:.95rem;color:var(--ink)}
+.search-row input::placeholder{color:#9aa39f}
+.search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(44,90,84,.15)}
+.search-row button{padding:.7rem 1.3rem;border:0;border-radius:999px;background:var(--brand);color:#fff;cursor:pointer;font-family:inherit;font-size:.92rem}
+.search-row button:hover{background:var(--brand-2)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--accent-2)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.card:hover .thumb img{transform:scale(1.07)}
+.card .tag{position:absolute;left:.75rem;top:.75rem;background:rgba(31,61,58,.85);color:#fff;font-size:.72rem;padding:.15rem .6rem;border-radius:999px;letter-spacing:.08em}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+.card-actions{margin-top:auto;display:flex;align-items:center;gap:.55rem;border-top:1px dashed var(--line);padding-top:.85rem}
+.mini{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.33rem .8rem;font-size:.82rem;color:var(--muted);cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:.2s}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini.liked{background:#fdf0e4;border-color:var(--accent);color:var(--accent)}
+.mini.saved{background:#e8f0ee;border-color:var(--brand-2);color:var(--brand)}
+.card-actions .spacer{flex:1}
+.empty-note{text-align:center;color:var(--muted);padding:2rem 0;display:none}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line);transform:translateX(-50%)}
+.timeline li{position:relative;width:50%;padding:0 2.2rem 2.2rem 0}
+.timeline li:nth-child(even){margin-left:50%;padding:0 0 2.2rem 2.2rem}
+.timeline li::before{content:"";position:absolute;right:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--paper)}
+.timeline li:nth-child(even)::before{left:-7px;right:auto}
+.timeline .year{font-size:1.05rem;color:var(--accent);letter-spacing:.1em;font-weight:700}
+.timeline p{font-size:.92rem;color:var(--muted);margin:.3rem 0 0}
+
+/* 表格式解析 */
+.spec-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.93rem}
+.spec-table th,.spec-table td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+.spec-table thead th{background:var(--brand);color:#eaf934;color:#eaf1ef;font-weight:600;letter-spacing:.06em}
+.spec-table tbody tr:last-child td{border-bottom:0}
+.spec-table tbody tr:hover{background:#f1f5f3}
+.table-scroll{overflow-x:auto}
+
+/* 声音/资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.news{background:#fff;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;transition:.25s}
+.news:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news img{aspect-ratio:16/9;object-fit:cover;transition:transform .6s}
+.news:hover img{transform:scale(1.05)}
+.news-body{padding:1.1rem 1.25rem 1.4rem}
+.news .date{font-size:.78rem;color:var(--accent);letter-spacing:.1em}
+.news p{font-size:.9rem;color:var(--muted)}
+
+/* FAQ */
+.faq{max-width:47rem;margin:0 auto}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.2rem;margin-bottom:.85rem;transition:border-color .2s}
+details[open]{border-color:var(--brand-2)}
+summary{cursor:pointer;padding:.95rem 0;font-size:1rem;color:var(--brand);list-style:none;position:relative;padding-right:2rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";position:absolute;right:0;top:.9rem;color:var(--accent);font-size:1.1rem;transition:transform .25s}
+details[open] summary::after{content:"－"}
+details p{font-size:.92rem;color:var(--muted);margin:0 0 1rem}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(120deg,var(--brand-3),var(--brand-2));color:#eaf1ef;border-radius:var(--radius);padding:2.6rem 2rem;text-align:center;margin-top:1rem}
+.subscribe h2{color:#fff}
+.subscribe p{color:#c8d6d3;max-width:44ch;margin:0 auto 1.4rem}
+.sub-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.sub-form input{padding:.75rem 1.2rem;border-radius:999px;border:0;min-width:15rem;font-family:inherit;font-size:.95rem}
+.sub-form button{padding:.75rem 1.6rem;border:0;border-radius:999px;background:var(--accent);color:#fff;font-family:inherit;font-size:.95rem;cursor:pointer;transition:.2s}
+.sub-form button:hover{background:#8d5020}
+.sub-msg{font-size:.85rem;color:var(--accent-2);margin-top:.85rem;min-height:1.3em}
+
+/* 页脚 */
+footer.site{background:var(--brand-3);color:#b9c8c5;padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;letter-spacing:.14em;margin:0 0 .9rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{color:#b9c8c5;font-size:.9rem}
+footer a:hover{color:var(--accent-2)}
+footer .brandline{font-size:1.15rem;color:#fff;letter-spacing:.2em;font-weight:700;margin-bottom:.7rem}
+footer p{font-size:.88rem;line-height:1.8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93a5a2}
+
+/* 悬浮按钮与提示 */
+.tools{position:fixed;right:1.1rem;bottom:1.3rem;display:grid;gap:.6rem;z-index:60}
+.tools button{width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;box-shadow:var(--shadow);transition:.2s;display:grid;place-items:center;font-family:inherit}
+.tools button:hover{background:var(--accent);transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-3);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);max-width:88vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:3.6rem 1.2rem 3rem}
+  .hero-figure{max-width:460px}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  .nav{height:60px}
+  .menu{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 1.2rem 1rem;gap:.15rem;display:none;box-shadow:var(--shadow)}
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .6rem;border-radius:10px}
+  section{padding:2.8rem 0}
+  .timeline::before{left:9px}
+  .timeline li,.timeline li:nth-child(even){width:100%;margin-left:0;padding:0 0 1.8rem 2.2rem}
+  .timeline li::before,.timeline li:nth-child(even)::before{left:3px;right:auto}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .subscribe{padding:2rem 1.2rem}
+}
+@media (max-width:480px){
+  html{font-size:95%}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+  .tools{right:.7rem;bottom:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>经典复古 · 中古风家居与生活器物</span>
+    <span>开馆时间 10:00—21:00 · 电话 400-820-1984</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">经典复古<em>JDFG</em></a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="mainMenu">
+        <li><a href="#about">品牌缘起</a></li>
+        <li><a href="#collection">复古选品</a></li>
+        <li><a href="#timeline">年代脉络</a></li>
+        <li><a href="#analysis">风格解析</a></li>
+        <li><a href="#journal">复古手记</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">预约到访</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1><span>JING DIAN FU GU</span>经典复古，让时间留下好看的痕迹</h1>
+      <p>我们相信，好的旧物不是被时间磨损，而是被时间镀上一层温润。经典复古从世界各地遴选上世纪三十年代至八十年代的家居与器物，经过修复、校准与重新编排，把中古风家居的秩序感带回今天的客厅。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#collection">查看本期复古选品</a>
+        <a class="btn btn-ghost" href="#about">了解经典复古的故事</a>
+      </div>
+      <p class="hero-note">※ 页面内容更新于 2026 年 12 月，实物以展厅当日陈列与线上清单为准。</p>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=60" alt="经典复古风格客厅中摆放的深色木质中古扶手椅与黄铜落地灯">
+    </figure>
+  </div>
+</section>
+
+<section class="stats" aria-label="品牌数据">
+  <div class="wrap stats-grid">
+    <div><b>12 年</b><span>专注经典复古家居选品</span></div>
+    <div><b>3800+</b><span>经手修复与流转的旧物</span></div>
+    <div><b>6 城</b><span>展厅与快闪空间</span></div>
+    <div><b>4.9 分</b><span>来访者口碑评分</span></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">BRAND STORY</span>
+      <h2>从一间旧仓库开始的经典复古事业</h2>
+      <p class="lead">2014 年，两位建筑背景的合伙人租下一间旧纺织仓库，把散落各地的老家具搬进来，一件件清理、打磨、校准。经典复古由此开始。</p>
+    </div>
+    <div class="about-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1615529328331-f8917597711f?auto=format&fit=crop&w=800&q=60" alt="经典复古展厅里成排摆放的中古木质边柜与藤编座椅">
+      </figure>
+      <div>
+        <h3>修复优先，而不是改造优先</h3>
+        <p>在经典复古的修复间里，我们会先判断一件家具的结构年龄：榫卯是否松动、木纹是否曾被反复上漆掩盖、金属件是否还能工作。能保留的原始痕迹尽量保留，只在结构安全与使用体验上做必要干预。这样处理后的中古风家居，既有年代感，也经得起每天使用。</p>
+        <h3>为当代生活重新编排</h3>
+        <p>经典复古不打算复刻某一种怀旧场景。我们更关心这些老物件放进现代住宅之后的表现：深色胡桃木餐桌如何与水泥墙面相处，藤编灯具能否照亮一间小户型客厅。我们的陈列师会按空间比例、采光与动线给出搭配建议，让经典复古成为一种顺手的生活方式，而非需要被观赏的布景。</p>
+        <ul class="about-list">
+          <li>每件选品附带年代、材质、修复记录与保养建议</li>
+          <li>提供上门测量与空间风格搭配咨询服务</li>
+          <li>支持旧物回收置换，让物件继续流转</li>
+          <li>展厅常设可触摸体验区，欢迎久坐试坐</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="collection">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">COLLECTION</span>
+      <h2>本期复古选品清单</h2>
+      <p class="lead">按品类筛选，或直接输入关键词，看看经典复古今天有什么新到的老物件。</p>
+    </div>
+
+    <div class="search-row">
+      <label for="searchInput" class="skip">搜索选品</label>
+      <input id="searchInput" type="search" placeholder="搜索：灯、藤编、胡桃木、边柜……" autocomplete="off">
+      <button type="button" id="searchBtn">筛选</button>
+    </div>
+
+    <div class="filters" role="group" aria-label="品类筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="seat">座椅</button>
+      <button class="chip" data-filter="cabinet">柜体</button>
+      <button class="chip" data-filter="light">灯具</button>
+      <button class="chip" data-filter="ware">器物</button>
+    </div>
+
+    <div class="cards" id="cardList">
+      <article class="card" data-cat="seat" data-key="胡桃木 扶手椅 中古 复古 座椅">
+        <div class="thumb"><span class="tag">座椅</span>
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=60" alt="经典复古胡桃木扶手椅，弧形靠背配藤编坐面">
+        </div>
+        <div class="card-body">
+          <h3>胡桃木弯臂扶手椅</h3>
+          <p>1960 年代北美工艺，经重新打磨与上蜡处理，坐面更换为手工藤编，适合作为阅读角主椅。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="46">♡ <span class="num">46</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="mini copy" data-title="胡桃木弯臂扶手椅">链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="light" data-key="黄铜 落地灯 复古 灯具 中古">
+        <div class="thumb"><span class="tag">灯具</span>
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=60" alt="经典复古黄铜杆落地灯，配米白布艺灯罩">
+        </div>
+        <div class="card-body">
+          <h3>黄铜杆落地灯</h3>
+          <p>黄铜灯体做旧哑光处理，灯罩为米白棉麻，光线柔和，适合搭配深色木地板与灰调墙面。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="38">♡ <span class="num">38</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="mini copy" data-title="黄铜杆落地灯">链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="cabinet" data-key="边柜 胡桃木 柜体 复古 中古 榫卯">
+        <div class="thumb"><span class="tag">柜体</span>
+          <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=700&q=60" alt="经典复古胡桃木长边柜，柜门带黄铜拉手">
+        </div>
+        <div class="card-body">
+          <h3>三段式胡桃木边柜</h3>
+          <p>完整保留原装铜拉手与滑轨，柜体内部重新做了防潮与除味处理，可作玄关柜或客厅收纳。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="57">♡ <span class="num">57</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="mini copy" data-title="三段式胡桃木边柜">链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="ware" data-key="器物 陶罐 复古 中古 手工">
+        <div class="thumb"><span class="tag">器物</span>
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=700&q=60" alt="经典复古手工陶罐与木托盘静物组合">
+        </div>
+        <div class="card-body">
+          <h3>手作粗陶花器组</h3>
+          <p>三件一组，胎体颗粒感明显，釉色自然过渡，插干枝或单枝花材都显得克制耐看。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="29">♡ <span class="num">29</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="mini copy" data-title="手作粗陶花器组">链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="seat" data-key="藤编 座椅 复古 中古 休闲椅">
+        <div class="thumb"><span class="tag">座椅</span>
+          <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=700&q=60" alt="经典复古藤编休闲椅，配深绿坐垫">
+        </div>
+        <div class="card-body">
+          <h3>藤编框架休闲椅</h3>
+          <p>藤面重新绷制，坐感弹性适中，搭配深绿棉麻坐垫，进门第一眼就有松弛的旧时光气息。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="41">♡ <span class="num">41</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="mini copy" data-title="藤编框架休闲椅">链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="light" data-key="台灯 玻璃 复古 灯具 中古">
+        <div class="thumb"><span class="tag">灯具</span>
+          <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=700&q=60" alt="经典复古乳白玻璃台灯，置于木质书桌上">
+        </div>
+        <div class="card-body">
+          <h3>乳白玻璃罩台灯</h3>
+          <p>灯罩为厚壁乳白玻璃，光线经过一次漫射，适合放在书桌或床头，夜里不刺眼。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="33">♡ <span class="num">33</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="mini copy" data-title="乳白玻璃罩台灯">链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="cabinet" data-key="柜体 玻璃 陈列柜 复古 中古">
+        <div class="thumb"><span class="tag">柜体</span>
+          <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=60" alt="经典复古玻璃门陈列柜，柜内摆放陶瓷与书籍">
+        </div>
+        <div class="card-body">
+          <h3>窄框玻璃陈列柜</h3>
+          <p>窄边框视觉轻盈，玻璃格层可调，适合展示瓷器、书籍与小型收藏，让墙面有节奏。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="24">♡ <span class="num">24</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="mini copy" data-title="窄框玻璃陈列柜">链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="ware" data-key="器物 铜器 复古 中古 茶具">
+        <div class="thumb"><span class="tag">器物</span>
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=60" alt="经典复古黄铜壶与陶杯组成的下午茶器物组合">
+        </div>
+        <div class="card-body">
+          <h3>黄铜壶与陶杯套装</h3>
+          <p>壶身有细微使用痕迹，保留包浆温度；陶杯胎色沉稳，适合慢饮场景与桌面陈列。</p>
+          <div class="card-actions">
+            <button class="mini like" data-count="27">♡ <span class="num">27</span></button>
+            <button class="mini save">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="mini copy" data-title="黄铜壶与陶杯套装">链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote">没有匹配的选品，换个关键词试试，例如“灯”“藤编”“胡桃木”。</p>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">CHRONICLE</span>
+      <h2>经典复古的年代脉络</h2>
+      <p class="lead">一件家具的样式，往往能读出它所处年代的生活尺度。我们把选品重心放在以下几个阶段。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span class="year">1930s</span>
+        <h3>手工与厚重的开始</h3>
+        <p>实木框架、黄铜连接件与厚实坐垫构成这一时期的典型语言。经典复古的选品中，这类作品多用于强调空间的稳重度。</p>
+      </li>
+      <li>
+        <span class="year">1950s</span>
+        <h3>线条开始收窄</h3>
+        <p>细腿、薄边与弧形靠背出现，家具从客厅中心向生活动线靠拢。中古风家居的轻巧感在这一阶段成型。</p>
+      </li>
+      <li>
+        <span class="year">1960s</span>
+        <h3>材质实验的十年</h3>
+        <p>藤编、玻璃、胶合木与金属大量并用，色彩也从沉静走向温和扩散。这一时期的边柜与灯具最受当代小户型欢迎。</p>
+      </li>
+      <li>
+        <span class="year">1970s</span>
+        <h3>色彩与图案的高峰</h3>
+        <p>大地色系、格纹与几何图案进入软装。经典复古在处理这一时期的作品时，更强调局部点缀而非整套复刻。</p>
+      </li>
+      <li>
+        <span class="year">1980s</span>
+        <h3>从怀旧到再设计</h3>
+        <p>结构简化、色彩回暖，旧物经过当代修复后重新进入日常生活。这也是经典复古提出“修复优先”的现实起点。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">STYLE GUIDE</span>
+      <h2>经典复古风格的搭配要点</h2>
+      <p class="lead">把老物件放进现代住宅，关键不在数量，而在比例、光线与材质之间的呼应。</p>
+    </div>
+    <div class="table-scroll">
+      <table class="spec-table">
+        <thead>
+          <tr><th>搭配维度</th><th>推荐做法</th><th>常见问题</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>色彩比例</td>
+            <td>以胡桃木深棕为骨架色，墙面留白或浅灰，占比约六成；点缀色控制在两成以内</td>
+            <td>深色家具堆叠过多，空间显闷</td>
+          </tr>
+          <tr>
+            <td>材质对比</td>
+            <td>木质、藤编、黄铜、棉麻四类材质至少出现三类，形成温度层次</td>
+            <td>全部金属或全部木质，缺少层次</td>
+          </tr>
+          <tr>
+            <td>尺度控制</td>
+            <td>主沙发占客厅宽度约六成，边柜高度不超过一米一</td>
+            <td>复古大件与层高不匹配</td>
+          </tr>
+          <tr>
+            <td>灯光安排</td>
+            <td>主灯偏暖，辅以落地灯与台灯形成三点照明</td>
+            <td>仅依赖顶灯，复古质感被压平</td>
+          </tr>
+          <tr>
+            <td>软装陈设</td>
+            <td>器物台面留白约一半，每处陈列不超过三件主物</td>
+            <td>小件堆满，视觉失焦</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="journal">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">JOURNAL</span>
+      <h2>复古手记</h2>
+      <p class="lead">关于经典复古的选品记录、修复笔记与空间观察，持续更新。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=60" alt="经典复古修复台上摊开的木料、砂纸与黄铜配件">
+        <div class="news-body">
+          <div class="date">2026.11.18</div>
+          <h3>一张旧边柜的三道工序</h3>
+          <p>从拆解清理到除锈上蜡，我们记录了一件中古边柜完整的修复流程。经典复古坚持先修复结构，再谈表面处理，这个过程往往决定它能否再陪伴下一个二十年。</p>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1622049848323-4a6f9e0e6d84?auto=format&fit=crop&w=800&q=60" alt="经典复古风格小客厅，复古单椅旁放着小圆几与绿植">
+        <div class="news-body">
+          <div class="date">2026.10.27</div>
+          <h3>小户型的中古风比例课</h3>
+          <p>三十平米的客厅同样可以容纳经典复古。关键是把单椅、落地灯与边几做成一个三角组合，让旧物有呼吸的位置，而不是沿墙一字排开。</p>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=60" alt="经典复古茶席上的黄铜壶、陶杯与旧木托盘">
+        <div class="news-body">
+          <div class="date">2026.09.12</div>
+          <h3>器物日常保养的六件小事</h3>
+          <p>黄铜怕潮、藤编怕晒、实木怕干湿骤变。经典复古在每件器物交付时都会附一张保养卡，把那些容易被忽略的小习惯写清楚，让旧物用得更久。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于经典复古的常见疑问</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>经典复古的家具是真正的老物件吗？</summary>
+        <p>展厅与清单中的中古家具均为有明确生产年代的古董或中古旧物，部分为限量再生系列。每件物品都会标注年代区间、用材与修复记录，参观或选购时可现场查验。</p>
+      </details>
+      <details>
+        <summary>修复会不会让家具失去原有味道？</summary>
+        <p>我们的原则是结构优先、表面克制。松动榫卯会重新加固，金属件会除锈恢复正常功能，但对原有包浆、木纹与使用痕迹尽量保留，避免过度打磨。</p>
+      </details>
+      <details>
+        <summary>可以只看不买，或者预约空间搭配咨询吗？</summary>
+        <p>欢迎到展厅慢慢逛。经典复古提供到店搭配咨询与上门测量服务，可先预约时间，由陈列师按您的空间采光、动线与现有家具给出中古风家居建议。</p>
+      </details>
+      <details>
+        <summary>大件家具如何配送与上楼？</summary>
+        <p>同城支持专业搬运与上门摆放，异地采用木架包装加物流配送。配送前会与您确认楼道宽度、电梯尺寸与入户路径，避免到货后无法搬运。</p>
+      </details>
+      <details>
+        <summary>旧家具可以置换或回收吗？</summary>
+        <p>可以。经评估后我们会给出回收方案，符合条件的旧物进入修复清单继续流转，这也是经典复古一直坚持的物件循环方式。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="subscribe">
+      <h2>预约到访经典复古展厅</h2>
+      <p>留下邮箱，我们会发送本周展厅开放时间、新到清单与空间搭配咨询安排。</p>
+      <form class="sub-form" id="subForm" novalidate>
+        <label class="skip" for="emailInput">邮箱地址</label>
+        <input id="emailInput" type="email" placeholder="请输入您的邮箱" required>
+        <button type="submit">预约到访</button>
+      </form>
+      <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brandline">经典复古</div>
+        <p>经典复古生活美学品牌，专注中古风家居、复古家具与器物选品，让时间留下好看的痕迹。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#collection">本期选品</a></li>
+          <li><a href="#timeline">年代脉络</a></li>
+          <li><a href="#analysis">风格解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">预约到访</a></li>
+          <li><a href="#journal">复古手记</a></li>
+          <li><a href="#collection">旧物置换</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>展厅：梧桐路 84 号旧仓库 B 座</li>
+          <li>电话：400-820-1984</li>
+          <li>邮箱：hello@jingdianfugu.example</li>
+          <li>开放：每日 10:00—21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 经典复古 版权所有</span>
+      <span>经典复古 · 经典复古家居 · 中古风生活美学</span>
+    </div>
+  </div>
+</footer>
+
+<div class="tools">
+  <button id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 品类筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var okCat = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var okKw = kw === '' || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = input.value.trim();
+    showToast(kw ? '搜索“' + kw + '”的结果已更新' : '已显示全部选品');
+  });
+
+  /* 点赞、收藏、复制链接 */
+  document.getElementById('cardList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        numEl.textContent = base + 1;
+        btn.firstChild.textContent = '♥ ';
+        showToast('已为这件复古选品点赞');
+      }else{
+        numEl.textContent = base;
+        btn.firstChild.textContent = '♡ ';
+        showToast('已取消点赞');
+      }
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入我的复古收藏' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy')){
+      var title = btn.dataset.title || '经典复古选品';
+      var link = location.origin + location.pathname + '?item=' + encodeURIComponent(title);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制“' + title + '”的链接');
+        }, function(){ showToast('复制失败，请手动复制链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('已复制“' + title + '”的链接'); }
+        catch(err){ showToast('复制失败，请手动复制链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* 预约表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!valid){
+      subMsg.textContent = '请填写有效的邮箱地址，我们会尽快回复。';
+      emailInput.focus();
+      return;
+    }
+    subMsg.textContent = '已收到预约，经典复古展厅开放时间将发送至 ' + val;
+    emailInput.value = '';
+    showToast('预约信息已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
